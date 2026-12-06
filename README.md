@@ -1,7 +1,5 @@
-<!-- ===================== BANNER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=190&section=header&text=Vedant%20Habbu&fontSize=50&fontColor=c0caf5&fontAlignY=36&desc=CSE%20%40%20RVITM%20%E2%80%A2%20Backend%20%26%20AI%20Builder&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="banner"/>
-</p>
+<h1 align="center">Hi, I'm Vedant Habbu 👋</h1>
+<p align="center"><b>CSE @ RVITM, Bengaluru · Backend & AI developer</b></p>
 
 <p align="center">
   <a href="https://github.com/VedantHabbu">
@@ -108,7 +106,3 @@ Mobile fitness coach whose plan adapts to the sessions you actually log. The LLM
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VedantHabbu/VedantHabbu/output/github-snake.svg"/>
   <img alt="contribution snake" src="https://raw.githubusercontent.com/VedantHabbu/VedantHabbu/output/github-snake-dark.svg"/>
 </picture>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=110&section=footer" width="100%" alt="footer"/>
-</p>
