@@ -1,36 +1,15 @@
 <h1 align="center">Hi, I'm Vedant Habbu 👋</h1>
-<p align="center"><b>CSE @ RVITM, Bengaluru · Backend & AI developer</b></p>
-
-<p align="center">
-  <a href="https://github.com/VedantHabbu">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+AI+apps+with+Python+%2B+FastAPI;Edge+AI+that+runs+offline+on+a+laptop;Grinding+DSA+in+Python;Linux+user+%E2%80%94+Fedora+%2B+Hyprland" alt="typing intro"/>
-  </a>
-</p>
-
-<p align="center">
-  <!-- TODO: put your real LinkedIn / email / portfolio links here, or delete the badge -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <img src="https://komarev.com/ghpvc/?username=VedantHabbu&style=for-the-badge&color=7aa2f7&label=Profile+views" alt="profile views"/>
-</p>
 
 ---
 
 ## 👋 About me
 
-```python
-class Vedant:
-    college   = "RV Institute of Technology and Management, Bengaluru"
-    degree    = "B.E. Computer Science (VTU) — 3rd year"
-    focus     = ["Backend (FastAPI)", "Applied AI / RAG", "Edge AI", "DSA"]
-    learning  = ["React", "TypeScript", "React Native"]
-    desktop   = "Fedora Linux + Hyprland"
-    open_to   = "SWE / backend / AI internships 🚀"
-```
+I'm a third-year Computer Science undergraduate at **RV Institute of Technology and Management, Bengaluru** (VTU). I focus on backend development with Python and FastAPI, and on applied AI: retrieval-augmented generation and models that run fully on-device.
 
-- 🏥 Building an **offline, on-device AI** that interviews patients before a consultation
-- 📄 Building **DocChat** — upload your documents and chat with them (RAG from scratch)
+- 🔭 Currently building an **offline, on-device AI** that interviews patients before a consultation
+- 📄 Building **DocChat**, an app for uploading documents and asking questions about them
+- 🌱 Learning **React** and **TypeScript**
+- 💼 Open to **software engineering, backend and AI internships**
 
 ---
 
